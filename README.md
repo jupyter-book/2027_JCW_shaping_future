@@ -33,3 +33,7 @@ Our **goals** for the workshop are to:
 
 Tentative program:
 ![workshop_program](./figures/WS1_program.png)
+
+---
+
+## More information coming soon!
