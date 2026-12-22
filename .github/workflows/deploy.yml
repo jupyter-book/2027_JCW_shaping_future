@@ -1,0 +1,20 @@
+name: Deploy
+
+on:
+  push:
+    # branches: [main]
+      
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  
+jobs:
+  deploy:
+    uses: FreekPols/JB-workflows/.github/workflows/workshop.yml@main
+    with:
+      build_pdf: false
+      execute_python: false
+      run_nb_checks: false
+      run_fig_checks: false
+      run_code_checks: false
